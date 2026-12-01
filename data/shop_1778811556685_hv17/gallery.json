@@ -709,6 +709,90 @@
           "uploadedAt": "2026-05-15T09:48:57.138Z",
           "note": "",
           "tags": []
+        },
+        {
+          "id": "img_1796108478013_2zcbzh",
+          "filename": "1796108476221_d69eh2_02_si-22-07b-02.jpg",
+          "originalName": "02_si-22-07b-02.jpg",
+          "path": "data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108476221_d69eh2_02_si-22-07b-02.jpg",
+          "sha": "9d26e90a02e63a895d3f9ccbe9295f27f4d7d7fd",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery/main/data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108476221_d69eh2_02_si-22-07b-02.jpg",
+          "size": 193041,
+          "uploadedAt": "2026-12-01T07:01:18.013Z",
+          "note": "",
+          "tags": []
+        },
+        {
+          "id": "img_1796108480119_3k522e",
+          "filename": "1796108478013_umvvrg_03_si-22-07b-03.jpg",
+          "originalName": "03_si-22-07b-03.jpg",
+          "path": "data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108478013_umvvrg_03_si-22-07b-03.jpg",
+          "sha": "36ef098b0861903b041faa814c06cb742a9383b6",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery/main/data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108478013_umvvrg_03_si-22-07b-03.jpg",
+          "size": 176777,
+          "uploadedAt": "2026-12-01T07:01:20.119Z",
+          "note": "",
+          "tags": []
+        },
+        {
+          "id": "img_1796108481733_6vf7yr",
+          "filename": "1796108480120_11goc9_04_si-22-07b-04.jpg",
+          "originalName": "04_si-22-07b-04.jpg",
+          "path": "data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108480120_11goc9_04_si-22-07b-04.jpg",
+          "sha": "11215c2dd30f1afd1d5c63e24210b6d2e2dfc168",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery/main/data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108480120_11goc9_04_si-22-07b-04.jpg",
+          "size": 178672,
+          "uploadedAt": "2026-12-01T07:01:21.733Z",
+          "note": "",
+          "tags": []
+        },
+        {
+          "id": "img_1796108483431_bt95rf",
+          "filename": "1796108481733_0ab726_05_si-22-07b-05.jpg",
+          "originalName": "05_si-22-07b-05.jpg",
+          "path": "data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108481733_0ab726_05_si-22-07b-05.jpg",
+          "sha": "616c502887169532c8f1008f5ad642769026d8cf",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery/main/data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108481733_0ab726_05_si-22-07b-05.jpg",
+          "size": 165363,
+          "uploadedAt": "2026-12-01T07:01:23.432Z",
+          "note": "",
+          "tags": []
+        },
+        {
+          "id": "img_1796108485752_n9fy5x",
+          "filename": "1796108483432_9015n5_06_si-22-07b-06.jpg",
+          "originalName": "06_si-22-07b-06.jpg",
+          "path": "data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108483432_9015n5_06_si-22-07b-06.jpg",
+          "sha": "5df337864ec0662f03c641fd804eda605b32c449",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery/main/data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108483432_9015n5_06_si-22-07b-06.jpg",
+          "size": 160691,
+          "uploadedAt": "2026-12-01T07:01:25.752Z",
+          "note": "",
+          "tags": []
+        },
+        {
+          "id": "img_1796108487586_h5c0rt",
+          "filename": "1796108485753_dhmlwz_07_si-22-07b-07.jpg",
+          "originalName": "07_si-22-07b-07.jpg",
+          "path": "data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108485753_dhmlwz_07_si-22-07b-07.jpg",
+          "sha": "0ebddd1c82bae5ab176473e784be1f3533cd5f89",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery/main/data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108485753_dhmlwz_07_si-22-07b-07.jpg",
+          "size": 180498,
+          "uploadedAt": "2026-12-01T07:01:27.587Z",
+          "note": "",
+          "tags": []
+        },
+        {
+          "id": "img_1796108489241_fvppm6",
+          "filename": "1796108487587_wr27eh_08_si-22-07b-08.jpg",
+          "originalName": "08_si-22-07b-08.jpg",
+          "path": "data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108487587_wr27eh_08_si-22-07b-08.jpg",
+          "sha": "433be80304f0505cb8baad6dde29b66f2f267e04",
+          "url": "https://raw.githubusercontent.com/kaiyoshida0318/imagegallery/main/data/shop_1778811556685_hv17/images/prod_1778823317155_q7w4ve/1796108487587_wr27eh_08_si-22-07b-08.jpg",
+          "size": 126335,
+          "uploadedAt": "2026-12-01T07:01:29.242Z",
+          "note": "",
+          "tags": []
         }
       ],
       "syncedAt": "2026-05-15T05:35:17.155Z"
